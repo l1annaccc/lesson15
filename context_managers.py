@@ -4,6 +4,7 @@ import time
 
 
 class FileContextManager:
+    """Контекстний менеджер для роботи з файлами"""
     def __init__(self, path, mode):
         self.path = Path(path)
         self.mode = mode
@@ -18,6 +19,7 @@ class FileContextManager:
 
 
 class ExecutionTimer:
+    """Контекстний менеджер для вимірювання часу виконання"""
     def __enter__(self):
         self.time = time.perf_counter()
         return self
@@ -30,6 +32,7 @@ class ExecutionTimer:
 
 
 class DirectoryContextManager:
+    """Контекстний менеджер для роботи з директоріями"""
     def __init__(self, path):
         self.path = Path(path)
 
